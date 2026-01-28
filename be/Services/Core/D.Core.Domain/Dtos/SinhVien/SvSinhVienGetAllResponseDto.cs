@@ -1,0 +1,24 @@
+﻿namespace D.Core.Domain.Dtos.SinhVien
+{
+    public class SvSinhVienGetAllResponseDto
+    {
+        public int IdSinhVien { get; set; }
+        public string Mssv { get; set; }
+        public string HoTen { get; set; }
+        //public int? IdSinhVien { get; set; }
+        //public string? Mssv { get; set; }
+        //public string? HoDem { get; set; }
+        //public string? Ten { get; set; }
+        //public DateTime? NgaySinh { get; set; }
+        //public string? NoiSinh { get; set; }
+        //public string? SoCccd { get; set; }
+        //public string? SoDienThoai { get; set; }
+        //public string? Email { get; set; }
+        //public int? KhoaHoc { get; set; }
+        //public int? Khoa { get; set; }
+        //public int? Nganh { get; set; }
+        //public int? LopQL { get; set; }
+        //public int? TrangThaiHoc { get; set; }
+
+    }
+}

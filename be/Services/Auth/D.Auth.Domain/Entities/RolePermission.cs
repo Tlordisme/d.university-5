@@ -1,0 +1,22 @@
+﻿using D.DomainBase.Entity;
+using System.ComponentModel;
+using System.ComponentModel.DataAnnotations.Schema;
+
+namespace D.Auth.Domain.Entities
+{
+    [Table(nameof(RolePermission), Schema = "auth")]
+    public class RolePermission : EntityBase
+    {
+        [Column("RoleId"), Description("Id của role.")]
+        public int RoleId { get; set; }
+
+        [Column("PermissionId"), Description("Id của permission.")]
+        public int? PermissionId { get; set; }
+
+        [ForeignKey(nameof(RoleId))]
+        public Role Role { get; set; }
+
+        [ForeignKey(nameof(PermissionId))]
+        public Permission Permission { get; set; }
+    }
+}

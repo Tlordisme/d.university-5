@@ -1,0 +1,32 @@
+.kpi-table-wrapper {
+  flex: 1;
+  min-height: 0;
+}
+
+.kpi-table-footer {
+  background: #fafafa;
+  border-top: 1px solid #f0f0f0;
+  padding: 12px 16px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  .footer-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .score-warning {
+    color: #fa8c16;
+    font-weight: 600;
+  }
+
+  .score-success {
+    color: #52c41a;
+    font-weight: 700;
+    font-size: 16px;
+  }
+}
